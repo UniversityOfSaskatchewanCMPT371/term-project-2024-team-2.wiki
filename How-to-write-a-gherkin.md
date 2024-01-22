@@ -1,4 +1,16 @@
 ## Gherkin Syntax
+
+We are using gherkins to define our test cases. Gherkins have been shown
+to greatly improve the developer-to-client understanding of not only
+how tests are being run but the expected functionality. Gherkins allow both
+developers and also clients to run the same tests without the client needing
+to fully understand how code works. 
+
+here is a full sample of how gherkins look, with some comments, take a look
+at specflow for some more examples and a gherkin writing tool.
+https://specflow.org
+
+
 Feature: DataLoad -> All features should have a brief title of what is tested
 
 Simple calculator for adding two numbers -> description of the feature
