@@ -1,10 +1,10 @@
 In order to run this project, you will need 4 different libraries:
--Three.js
--drei 
--react-three-fiber
--react-xr 
+* Three.js
+* drei 
+* react-three-fiber
+* react-xr 
 
-These can be installed in your project folder by running the following command: 
+These can be installed in your project folder by running the following command:
 `npm install three drei react-three-fiber @react-three/xr`
 
 This will allow you to use the tools needed to edit and add to the project, if you want to 
