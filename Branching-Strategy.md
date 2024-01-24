@@ -56,12 +56,29 @@ I think I fixed it this time?
 [empty commit messages]
 ```
 ## 4. How to deal with bugs
-* If bugs are found mid-release, bug fixes should be merged in the release branch.
-* If bugs are found in the after a release branch is merged:
+* If bugs are **found mid-release**, bug fixes should be merged in the release branch.
+* If bugs are **found after the problematic release branch (where the bug is introduced) is merged**, there are 3 techniques that you can consider:
 
--> Merge the bug fix into the release branch.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. If the bug fix is **minor** and we currently **have no release branch**.
 
--> Re-merge the release branch into the main branch.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Merge the bug fix into the problematic release branch.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Re-merge the release branch into the main branch.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. If the bug fix is **minor** and we currently **have a new release branch** (different from the one that introduces the bug):
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Merge the bug fix into the current release branch.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. If the bug is **critical** and/or **contains a substantial amount of code changes**:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Merge the bug fix into the problematic release branch
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Create a new branch off the main branch
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Cherry-pick the bug fix from the problematic release branch to the new branch
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Merge the new branch into main
+
 
 ## 5. Development environments
 * Testing Environment
