@@ -23,7 +23,6 @@ release/<deliverableNumber>
 * Upon completion, should be merged into the release branch
 * Topic branch naming convention:
 
-
 ```
 <#issueNumber>-name-of-the-branch
 
@@ -39,6 +38,22 @@ More detailed explanatory text, if necessary. Maximum 80 characters to wrap it.
 
 - Hyphen for bullet points.
 
+```
+* Good Examples of Commit Messages:
+```
+feat: improve performance with lazy load implementation for images
+chore: update npm dependency to latest version
+Fix bug preventing users from submitting the subscribe form
+Update incorrect client phone number within footer body per client request
+```
+* Bad Examples of Commit Messages:
+```
+fixed bug on landing page
+Changed style
+address review comment
+oops
+I think I fixed it this time?
+[empty commit messages]
 ```
 ## 4. How to deal with bugs
 * If bugs are found mid-release, bug fixes should be merged in the release branch.
