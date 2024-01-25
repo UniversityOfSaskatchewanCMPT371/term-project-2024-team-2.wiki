@@ -87,13 +87,14 @@ I think I fixed it this time?
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Merge the new branch into master
 
 
-## 5. Development environments
-* Testing Environment
-* Production Environment
+## 5. Development Environments
+There will be two distinct environments that will have unique Firebase deployments:
+* Testing Environment: Built from the release branch.
+* Production Environment: Built from the master branch.
 
-## 6.  GitHub actions/ Build Pipeline
+## 6.  GitHub Actions/Build Pipeline
 
 The flow should be as follows:
-1. Run default actions (e.g. build the application, run check style, security scanning, tests, etc).
-2. If PR is into release, deploy to Testing environment (run vite development server).
-3. If the sprint is completed and ready, merge it into the production environment. (run build & then get Firebase to deploy)
+1. Run base actions (e.g. build the application, run check style, security scanning, tests, etc).
+2. If PR is into release, deploy to the testing environment.
+3. If the sprint is completed and ready, merge it into the production environment.
