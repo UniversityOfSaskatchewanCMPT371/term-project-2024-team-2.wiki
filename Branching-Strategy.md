@@ -21,24 +21,31 @@ release/<deliverableNumber>
 * Contain work-in-progress features and bug fixes.
 * Based off the current release branch.
 * Upon completion, should be merged into the release branch
-* Topic branch naming convention:
+* **Topic branch naming convention**:
 
 ```
-<#issueNumber>-name-of-the-branch
+#<issueNumber>-name-of-the-branch
 
 ```
 
-* Commit message convention:
+Note: Branches CANNOT be linked automatically to the issue by prefixing branch name with #\<issueNumber\>. To link a branch to an issue, please choose 'Create the branch' under 'Development' in the right sidebar of the issue.
 
+![](https://docs.github.com/assets/cb-28716/mw-1440/images/help/issues/create-a-branch.webp)
+
+
+* **Commit message convention**:
 
 ```
-<#issueNumber> [Action] Short summary (50 chars or less, this is the subject)
+#<issueNumber> [Action] Short summary (50 chars or less, this is the subject)
 
 More detailed explanatory text, if necessary. Maximum 80 characters to wrap it.
 
 - Hyphen for bullet points.
 
 ```
+
+Note: #\<issueNumber> will automatically be linked the issue.
+
 * Good Examples of Commit Messages:
 ```
 feat: improve performance with lazy load implementation for images
