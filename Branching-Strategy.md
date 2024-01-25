@@ -3,11 +3,11 @@
 The branching strategy that we will be using is more or less a simplified version of the GitFlow strategy.
 ![](http://releaseflow.org/img/releaseflow-main.png)
 
-## 1. Main Branch
+## 1. Master Branch
 * Exclusively contain fully completed and tested deliverables.
 * Deployed to the Production environment.
 ## 2. Release Branch
-* Contain completed and tested work of the current deliverable, once the deliverable is finished, will be merged into the main branch through a Pull Request (attached with a Git issue).
+* Contain completed and tested work of the current deliverable, once the deliverable is finished, will be merged into the master branch through a Pull Request (attached with a Git issue).
 * Serve as the starting point for all pull requests and topic branches.
 * Code freeze occurs on the Friday before the deliverable deadline; no new merges are accepted on the release branch thereafter.
 * Get deployed to Testing Environment.
@@ -63,7 +63,7 @@ I think I fixed it this time?
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Merge the bug fix into the problematic release branch.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Re-merge the release branch into the main branch.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Re-merge the release branch into the master branch.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. If the bug fix is **minor** and we currently **have a new release branch** (different from the one that introduces the bug):
 
@@ -73,11 +73,11 @@ I think I fixed it this time?
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Merge the bug fix into the problematic release branch
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Create a new branch off the main branch
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Create a new branch off the master branch
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Cherry-pick the bug fix from the problematic release branch to the new branch
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Merge the new branch into main
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Merge the new branch into master
 
 
 ## 5. Development environments
