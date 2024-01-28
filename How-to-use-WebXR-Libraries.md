@@ -35,6 +35,8 @@ while inside the VR experience so thought to mention/keep it.
 - **<XR>**: The `<XR>` component from react-xr enables XR capabilities within a react-three-fiber scene. It provides the necessary setup and controls for creating immersive XR experiences using Three.js and React. VR will not work without this I believe, at least not with these 
 Libraries
 
+- **<Controllers>** component from react-three-xr gives the user the ability to interact with the environment through two virtual controllers that appear on the display. For the oculus quest, the trigger button is what is used for interaction on objects. Looking at possibilities of changing it if thats something we may need.
+
 ---
 
 There will be updates to this document.
