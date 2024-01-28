@@ -36,4 +36,4 @@ Accepted
 3. The Plot component will generate each Axis component.
 4. The Plot component will generate all Datapoint components.
 
-The current data model is in the initial design phase. There will be future updates to include further detail. We are currently exploring the use of IndexedDB within the browser for storing formulated data. The goal is to have a extensible plot implementation that can be used with a wide variety of data inputs, including both nominal and categorical data.
+The current data model is in the initial design phase. There will be future updates to include further detail. We are currently exploring the use of IndexedDB within the browser for storing formulated data. The goal is to have an extensible plot implementation that can be used with a wide variety of data inputs, including both nominal and categorical data.
