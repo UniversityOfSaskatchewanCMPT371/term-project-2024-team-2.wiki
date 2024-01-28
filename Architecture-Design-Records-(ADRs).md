@@ -28,3 +28,12 @@ Accepted
 * Future Considerations:
   * Continuous monitoring and assessment of PCA performance on the Oculus.
 
+# 2. Data Model 
+![ID1-Data-Model](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/76539691/9c732104-badf-4d79-ba66-d90913fa0311)
+## Data handling process:
+1. Read CSV data file
+2. Create the Plot component. It will be responsible for generating and rendering the plotted data.
+3. The Plot component will generate each Axis component.
+4. The Plot component will generate all Datapoint components.
+
+The current data model is in the initial design phase. There will be future updates to include further detail. We are currently exploring the use of IndexedDB within the browser for storing formulated data. The goal is to have a extensible plot implementation that can be used with a wide variety of data inputs, including both nominal and categorical data.
