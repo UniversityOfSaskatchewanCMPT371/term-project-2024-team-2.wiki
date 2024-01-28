@@ -1,14 +1,14 @@
 **Technical Manual: Three.js, drei, react-three-fiber, react-xr**
 
----
+***
 
-**1. Introduction**
+# 1. Introduction**
 
 This technical manual provides a quick reference guide for utilizing key components from the Three.js library along with drei, react-three-fiber, and react-xr extensions. There will be updates and everyone is free to update it as they learn. 
 
----
+***
 
-**2. Libraries Overview**
+# 2. Libraries Overview**
 
 - **Three.js**: Three.js is a popular JavaScript library used for creating and displaying 3D computer graphics in a web browser. It provides a wide range of features for creating and manipulating 3D scenes, including geometry, materials, lighting, cameras, and more.
 
@@ -18,9 +18,9 @@ This technical manual provides a quick reference guide for utilizing key compone
 
 - **react-xr**: React XR is an extension for react-three-fiber that enables the creation of immersive XR experiences (Virtual Reality, Augmented Reality, Mixed Reality) using Three.js and React.
 
----
+***
 
-**3. Key Components**
+# 3. Key Components**
 
 - **<Interactive>**: The `<Interactive>` component from drei provides interactivity to objects in a Three.js scene. It allows for mouse or touch-based interactions such as hovering, clicking, dragging, and more. This is used to get the oculus controllers to be used to interact 
 with objects. 
