@@ -29,7 +29,9 @@ Accepted
   * Continuous monitoring and assessment of PCA performance on the Oculus.
 
 # 2. Data Model 
-![ID1-Data-Model](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/76539691/9c732104-badf-4d79-ba66-d90913fa0311)
+![ID1-Data-Model](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/60230689/66a0b96e-697e-4730-a357-c1f4e9ff66ab)
+
+
 ## Data handling process:
 1. Read CSV data file
 2. Create the Plot component. It will be responsible for generating and rendering the plotted data.
