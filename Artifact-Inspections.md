@@ -6,9 +6,9 @@
 
 ## Participants:
 - Author: Tony Nguyen
-- Reader: Quinn Brown
+- Reader: Jesse Haug
 - Moderator/Recorder: Matthew Buglass
-- Inspector: Jesse Haug
+- Inspector: Quinn Brown
 
 ## Review Package:
 Artifact to be inspected: [Logging Config](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/85)
@@ -19,6 +19,7 @@ Artifact to be inspected: [Logging Config](https://github.com/UniversityOfSaskat
 
 ## Meeting Minutes:
 ### Reading:
+
 
 ### Feedback:
 
@@ -35,9 +36,9 @@ Artifact to be inspected: [Logging Config](https://github.com/UniversityOfSaskat
 
 ## Participants:
 - Author: Matthew Buglass
-- Reader: Jesse Haug
+- Reader: Quinn Brown
 - Moderator/Recorder: Mitchell Wagner
-- Inspector: Quinn Brown
+- Inspector: Jesse Haug
 
 ## Review Package:
 Artifact to be inspected: 
