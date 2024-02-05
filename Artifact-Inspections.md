@@ -16,6 +16,8 @@ Artifact to be inspected: [Logging Config](https://github.com/UniversityOfSaskat
 ### Work Overview:
 
 ### Challenges Addressed/Encountered:
+- Tests written with Jest don't work with the Vite project, need to install Babel to resolve this. Now imported modules can be run and tested.
+- Log4js (logging package) is asynchronous by default. I employed log4js.shutdown() to sync code execution in test cases. I did not know this and wasted a handful of time questioning my sanity.
 
 ## Meeting Minutes:
 ### Reading:
@@ -43,8 +45,11 @@ Do tests have to/should be in the React app?
   - Add testing for what is not in the log files. i.e. make sure debug messages don't end up in either file and info and warning messages don't end up in the error file. 
 
 ## Followup:
+- .babel.rc is a configuration file for the Babel package. "@babel/preset-env" is a provided preset config for Babel, this allows the use of latest JS feature without worrying about the target environment's support. For example, target env does not support the ES6 arrow function. This preset will automatically include the necessary plugin to transform the arrow function to equivalent code that the target env could run. Babel is used here to ensure Jest's tests can recognize imported modules from Vite's project.
+- Log4js could handle logging from multiple locations and concurrent writing to a log file. It used streams in Node.js, which is designed to take on concurrency writes. That is all I know so far and I am comfortable with working with this level of abstraction. I could research more if required.
+
 ### Addressed Feedback:
-- All feedback addressed, see changes made below.
+- All feedback addressed (hopefully), see changes made below.
 
 ### Changes Made:
 - Added error category to log error and above logs.
