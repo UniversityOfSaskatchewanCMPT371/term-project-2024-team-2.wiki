@@ -27,7 +27,7 @@ Artifact to be inspected: [Logging Config](https://github.com/UniversityOfSaskat
 
 ### Changes Made:
 ---
-# Artifact Inspection: Matthee Buglass
+# Artifact Inspection: Matthew Buglass
 - GitHub Inspection Issue: [#87](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/87)
 - GitHub Work Issue: [#49](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/49)
 - Date of Inspection: TDB
