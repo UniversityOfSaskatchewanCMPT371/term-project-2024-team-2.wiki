@@ -19,9 +19,28 @@ Artifact to be inspected: [Logging Config](https://github.com/UniversityOfSaskat
 
 ## Meeting Minutes:
 ### Reading:
-
+Babel RC file
+- Unsure of what it does
+- Config file specifying default values to allow log4js to be Vite and Typescript-compatible
+Log config:
+- appenders define the file path and where to go
+- persists log in a files
+- Errors consist of error and fatal messages
+- Info consists of info, warning, error, and fatal messages
+Log Unit test
+- Send a message of 4 levels
+- Check that the messages are in the file
+How does log4js handle logging from multiple locations?
+- Is it going to be a problem?
+Do tests have to/should be in the React app?
+- test folder needs to be in the React app
 
 ### Feedback:
+- Need to add another category to the log config for correct configuration
+- Need some more documentation, maybe in the log config or as a `src/README.md`
+- Test changes
+  - Split testing the loggers into separate tests, one for info logger and one for the error logger
+  - Add testing for what is not in the log files. i.e. make sure debug messages don't end up in either file and info and warning messages don't end up in the error file. 
 
 ## Followup:
 ### Addressed Feedback:
