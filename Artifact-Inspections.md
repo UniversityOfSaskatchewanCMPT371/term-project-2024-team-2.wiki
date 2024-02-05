@@ -52,6 +52,7 @@ Artifact to be inspected:
 - I also added a PR template to make it easy to "do the right thing"
 
 ### Challenges Addressed/Encountered:
+- None to mention
 
 ## Meeting Minutes:
 ### Reading:
