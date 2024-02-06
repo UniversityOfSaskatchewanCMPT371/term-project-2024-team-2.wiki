@@ -70,11 +70,17 @@ Do tests have to/should be in the React app?
 - Inspector: 
 
 ## Review Package:
-Artifact to be inspected: [<artifact_name>](<artifact_link>)
+Artifact to be inspected: [Fix bug with jest config](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/100)
 
 ### Work Overview:
+There were errors ogiginally encountered with Tony, and later they were starting to show as general problems with 
+Jest. This fix is designated to addresss those problems
 
 ### Challenges Addressed/Encountered:
+1. Tony could not write tests, had to use babel
+2. When writing tests with ts, they would fail
+3. Jest config file was missing
+4. Tests that broke were fixed
 
 ## Meeting Minutes:
 ### Reading:
