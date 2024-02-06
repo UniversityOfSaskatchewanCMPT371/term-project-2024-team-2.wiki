@@ -65,9 +65,9 @@ Do tests have to/should be in the React app?
 
 ## Participants:
 - Author: Mitchell Wagner
-- Reader: 
-- Moderator/Recorder: 
-- Inspector: 
+- Reader: Aesha
+- Moderator/Recorder: Jesse
+- Inspector: Zander
 
 ## Review Package:
 Artifact to be inspected: [Fix bug with jest config](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/100)
@@ -88,12 +88,33 @@ Have tony review his implementation of babel with logger - the logger should now
 ## Meeting Minutes:
 ### Reading:
 
+- Read through the Pull-Request description to get full idea of what was being reviewed  
+- Started reviewing the code 
+  - Going over the jest.config.js
+    - Fixing code as we go
+  - Error-and-above-log-config.test.tsx 
+    - No issues 
+  - Info-and-above-log-config.test.txc
+  
+
 ### Feedback:
+- Found typescript inside a .js file
+- Rename the possible config functions 
+- Remove the commented out code that was for javascript 
+- Use 'export const config' at the start of the function 
 
 ## Followup:
+- Mitch is going to look into the changing of file types to see if it will still work 
+- Will also look into changing the config name so we could possibly have more
+- After style sheet is released, will change the export const if that is what we decide 
+
 ### Addressed Feedback:
+- Having issues with converting .js into a .tsx
+- Commented lines of code came from original documentation that was originally in Javascript, will be removed
 
 ### Changes Made:
+- Removed commented out lines of code 
+
 ---
 # Artifact Inspection: Matthew Buglass
 - GitHub Inspection Issue: [#87](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/87)
