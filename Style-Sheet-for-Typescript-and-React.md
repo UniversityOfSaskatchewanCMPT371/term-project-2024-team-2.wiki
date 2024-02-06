@@ -46,6 +46,24 @@ Good Example:<br/>
 `` */``
 
 ## Prop Usage
+1. Practice passing in the component types with the props 
+
+Bad Example: 
+``const UserComponent = (props: any) => …``
+<br/>
+Good Example: 
+``const UserComponent = (props: ``
+``{ name: string, age: integer }``
+``) => …`` 
+
+2. Use ? symbol to specify optional properties in the component 
+Example: 
+``const UserComponent = (props: ``
+``{ name: string, age?: integer }`` 
+``) => …``
+
+
+
 
 ## Reference
 https://google.github.io/styleguide/tsguide.html
