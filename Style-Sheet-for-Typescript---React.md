@@ -3,7 +3,8 @@
 ### 1. Use const and let to declare variables 
 
 Example:<br/>
-``const foo = value;	// use if “foo” never changes``<br/>
+``const foo = value;	// use if “foo” never changes``
+<br/>
 ``let bar = otherValue; 	// use if “bar” reassigned in same block in which defined``
 
 ### 2. Use const by default, unless reassigning a variable 
