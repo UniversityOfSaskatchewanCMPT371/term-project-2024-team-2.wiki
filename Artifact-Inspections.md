@@ -82,6 +82,9 @@ Jest. This fix is designated to addresss those problems
 3. Jest config file was missing
 4. Tests that broke were fixed
 
+-- Next steps
+Have tony review his implementation of babel with logger - the logger should now work with Jest native without babel
+
 ## Meeting Minutes:
 ### Reading:
 
