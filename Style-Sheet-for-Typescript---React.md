@@ -9,12 +9,12 @@ Example:<br/>
 
 ### 2. Use const by default, unless reassigning a variable 
 
-### 3. Refrain from using var 
-- function scoped in JavaScript, complex 
+### 3. Refrain from using var<br/> 
+- function scoped in JavaScript, complex<br/> 
 - may lead to difficulty in understanding bugs 
 
-### 4. Ensure 1 variable per declaration 
-Good Example: let a = 1; let b = 2; 
+### 4. Ensure 1 variable per declaration<br/> 
+Good Example: let a = 1; let b = 2;<br/> 
 Bad Example: let a = 1, b = 2;
 
 ## Commenting
