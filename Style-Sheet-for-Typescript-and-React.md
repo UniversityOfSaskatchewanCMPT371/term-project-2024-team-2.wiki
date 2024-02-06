@@ -47,7 +47,6 @@ Good Example:<br/>
 
 ## Prop Usage
 1. Practice passing in the component types with the props 
-<br/>
 Bad Example: 
 <br/>
 ``const UserComponent = (props: any) => …``
@@ -61,7 +60,6 @@ Good Example:
 ``) => …`` 
 
 2. Use ? symbol to specify optional properties in the component 
-<br/>
 Example:
 <br/> 
 ``const UserComponent = (props: ``
@@ -69,9 +67,6 @@ Example:
 ``   { name: string, age?: integer }``
 <br/> 
 ``) => …``
-
-
-
 
 ## Reference
 https://google.github.io/styleguide/tsguide.html
