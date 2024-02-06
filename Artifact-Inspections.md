@@ -57,6 +57,35 @@ Do tests have to/should be in the React app?
 - Removed existing test and added two test files to check log messages per the above feedback suggestion.
 - (Further changes after above) Update log config, its doc string and tests.
 ---
+# Artifact Inspection: Mitchell Wagner
+- GitHub Inspection Issue: [#92](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/92)
+- GitHub Work Issue: [#100](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/100)
+- Date of Inspection: February 6th, 2023
+- Incremental Deliverable: 2
+
+## Participants:
+- Author: Mitchell Wagner
+- Reader: 
+- Moderator/Recorder: 
+- Inspector: 
+
+## Review Package:
+Artifact to be inspected: [<artifact_name>](<artifact_link>)
+
+### Work Overview:
+
+### Challenges Addressed/Encountered:
+
+## Meeting Minutes:
+### Reading:
+
+### Feedback:
+
+## Followup:
+### Addressed Feedback:
+
+### Changes Made:
+---
 # Artifact Inspection: Matthew Buglass
 - GitHub Inspection Issue: [#87](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/87)
 - GitHub Work Issue: [#49](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/49)
