@@ -35,14 +35,14 @@ Bad Example:<br/>
 
 ``/* Describe the function behaviour.``
 <br/>
-``* Param:`` 
+`` * Param:`` 
 <br/>
-``* Precond:`` 
+`` * Precond:`` 
 <br/>
-``* Postcond:`` 
+`` * Postcond:`` 
 <br/>
-``* Return:`` 
+`` * Return:`` 
 <br/>
-``*/``
+`` */``
 
 ## Prop Usage
