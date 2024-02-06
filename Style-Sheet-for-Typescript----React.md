@@ -23,9 +23,9 @@ Bad Example:<br/>
 
 ## Commenting
 
-- Try to avoid unnecessary comments and name variables/methods what they are. 
-- Use comments to provide context when unable to be expressed through code (e.g. config files). 
-- Explain why in comments, NOT how and what. 
+- Try to avoid unnecessary comments and name variables/methods what they are
+- Use comments to provide context when unable to express through code (e.g. config files)
+- Explain why in comments, NOT how and what
 
 ### Single-line Comments: 
 ``// in-line comment for a specific segment in code``
