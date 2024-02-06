@@ -53,7 +53,9 @@ Bad Example:
 <br/>
 Good Example: 
 ``const UserComponent = (props: ``
+<br/>
 ``{ name: string, age: integer }``
+<br/>
 ``) => …`` 
 
 2. Use ? symbol to specify optional properties in the component 
