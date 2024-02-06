@@ -24,15 +24,21 @@ Bad Example:<br/>
 ## Commenting
 
 - Try to avoid unnecessary comments and name variables/methods what they are. 
-<br/>
 - Use comments to provide context when unable to be expressed through code (e.g. config files). 
-<br/>
 - Explain why in comments, NOT how and what. 
-<br/>
+
 ### Single-line Comments: 
-`// in-line comment for a specific segment in code `
-<br/>
-Multi-line Comments - used for method documnetation /* Describe the function behaviour. * Param: * Precond: * Postcond: * Return: */
+``// in-line comment for a specific segment in code``
+
+### Multi-line Comments:
+- used for method documentation 
+``/* Describe the function behaviour. 
+* Param: 
+* Precond: 
+* Postcond: 
+* Return: 
+*/
+``
 
 
 ## Prop Usage
