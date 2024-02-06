@@ -14,8 +14,11 @@ Example:<br/>
 - may lead to difficulty in understanding bugs 
 
 ### 4. Ensure 1 variable per declaration<br/> 
-Good Example: let a = 1; let b = 2;<br/> 
-Bad Example: let a = 1, b = 2;
+Good Example:<br/> 
+``let a = 1; let b = 2;``
+<br/> 
+Bad Example:<br/> 
+``let a = 1, b = 2;``
 
 ## Commenting
 
