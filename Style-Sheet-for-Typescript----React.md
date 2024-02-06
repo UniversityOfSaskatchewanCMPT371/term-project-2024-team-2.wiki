@@ -32,7 +32,7 @@ Bad Example:<br/>
 
 ### Multi-line Comments:
 - used for method documentation 
-<br/> 
+
 ``/* Describe the function behaviour.``
 <br/>
 ``* Param:`` 
