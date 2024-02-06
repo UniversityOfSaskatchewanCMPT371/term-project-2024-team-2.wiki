@@ -4,7 +4,7 @@
 
 Example: 
 const foo = value;	// use if “foo” never changes 
-let bar = otherValue 	// use if “bar” reassigned in same block in which defined 
+let bar = otherValue; 	// use if “bar” reassigned in same block in which defined 
 
 2. Use const by default, unless reassigning a variable 
 
