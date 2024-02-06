@@ -55,6 +55,7 @@ Do tests have to/should be in the React app?
 - Added error category to log error and above logs.
 - Added docstrings in log-config.tsx explain how the loggers work with examples.
 - Removed existing test and added two test files to check log messages per the above feedback suggestion.
+- (Further changes after above) Update log config, its doc string and tests.
 ---
 # Artifact Inspection: Matthew Buglass
 - GitHub Inspection Issue: [#87](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/87)
