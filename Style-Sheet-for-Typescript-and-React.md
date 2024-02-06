@@ -46,7 +46,7 @@ Good Example:<br/>
 `` */``
 
 ## Prop Usage
-1. Practice passing in the component types with the props
+### 1. Practice passing in the component types with the props
  
 Bad Example: 
 <br/>
@@ -60,7 +60,7 @@ Good Example:
 <br/>
 ``) => …`` 
 
-2. Use ? symbol to specify optional properties in the component 
+### 2. Use ? symbol to specify optional properties in the component 
 
 Example:
 <br/> 
