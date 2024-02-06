@@ -47,8 +47,9 @@ Good Example:<br/>
 
 ## Prop Usage
 1. Practice passing in the component types with the props 
-
+<br/>
 Bad Example: 
+<br/>
 ``const UserComponent = (props: any) => …``
 <br/>
 Good Example: 
@@ -60,6 +61,7 @@ Good Example:
 ``) => …`` 
 
 2. Use ? symbol to specify optional properties in the component 
+<br/>
 Example:
 <br/> 
 ``const UserComponent = (props: ``
