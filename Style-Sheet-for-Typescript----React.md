@@ -46,3 +46,6 @@ Bad Example:<br/>
 `` */``
 
 ## Prop Usage
+
+## Reference
+https://google.github.io/styleguide/tsguide.html
