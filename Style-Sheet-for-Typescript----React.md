@@ -33,11 +33,16 @@ Bad Example:<br/>
 ### Multi-line Comments:
 - used for method documentation 
 <br/> 
-``/* Describe the function behaviour. 
-* Param: 
-* Precond: 
-* Postcond: 
-* Return: 
+``/* Describe the function behaviour.``
+<br/>
+* Param:`` 
+<br/>
+* Precond:`` 
+<br/>
+* Postcond:`` 
+<br/>
+* Return:`` 
+<br/>
 */``
 
 ## Prop Usage
