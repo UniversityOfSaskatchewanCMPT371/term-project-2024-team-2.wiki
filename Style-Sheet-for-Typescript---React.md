@@ -3,9 +3,9 @@
 ### 1. Use const and let to declare variables 
 
 Example: 
-const foo = value;	// use if “foo” never changes 
+``const foo = value;	// use if “foo” never changes 
 let bar = otherValue; 	// use if “bar” reassigned in same block in which defined 
-
+``
 ### 2. Use const by default, unless reassigning a variable 
 
 ### 3. Refrain from using var 
