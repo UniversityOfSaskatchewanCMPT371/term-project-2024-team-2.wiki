@@ -3,6 +3,8 @@ Welcome to the High Dimensional Data Visualization: An Oculus-Based Tool for 3D 
 ## Project Progress
 To see the currently deployed version of the software and instructions on how to access it without a VR headset, please see [How to access App publicly](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/wiki/How-to-access-App-publicly).
 
+Activity Log is located [here](https://docs.google.com/spreadsheets/d/1kvRQiQaqpwscbQcnwREXlYlNXwZ04CmLpTjkjTsfapY/edit#gid=0)
+
 ***
 
 ## Developer Articles
