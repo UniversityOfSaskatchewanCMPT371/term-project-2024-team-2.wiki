@@ -13,7 +13,8 @@ import { logConfig } from './path_to_log-config';
 
 ## Apply the log configuration
 ```js
-log4js.configure(logConfig);```
+log4js.configure(logConfig);
+```
 
 ## Define and initialize a logger
 ```js
