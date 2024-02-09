@@ -19,7 +19,8 @@ log4js.configure(logConfig);
 ## Define and initialize a logger
 ```js
 logger = log4js.getLogger();
-let logger: log4js.Logger;```
+let logger: log4js.Logger;
+```
 
 ## Start logging
 ```js
