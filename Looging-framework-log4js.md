@@ -7,7 +7,7 @@
 # Documentation:
 ## Import log4js modules 
 import * as log4js from "log4js";
-import { logConfig } from './path_to_log-config';
+``import { logConfig } from './path_to_log-config';``
 
 ## Apply the log configuration
 log4js.configure(logConfig);
