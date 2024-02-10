@@ -68,3 +68,4 @@ Under Review.
 * Future Considerations:
   * How realistic is the scalability of IndexedDB
   * If a future goal is to allow for concurrent analysis of a dataset, the architecture would have to migrate to server-size storage.
+# 4. Component Diagram
