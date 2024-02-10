@@ -39,3 +39,32 @@ Accepted
 4. The Plot component will generate all Datapoint components.
 
 The current data model is in the initial design phase. There will be future updates to include further detail. We are currently exploring the use of IndexedDB within the browser for storing formulated data. The goal is to have an extensible plot implementation that can be used with a wide variety of data inputs, including both nominal and categorical data.
+
+# 3. Sequence Diagram
+
+![data_flow_sequence_diagram](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/60230689/ddb02b64-8a71-40b7-a4b6-5b627f6e1588)
+
+## Context
+This sequence diagram serves to guide our implementation of the interfaces between models and describes how requests are handled.
+
+## Decision
+* Browser memory and IndexedDB will serve roles and relationships similar to L1 and L2 caches
+* When we get a request for column data if they are already present in our instantiate DataPoints, we return that data and don't hit Indexed DB. 
+* If we don't have the data in the DataPoints we get it from IndexedDB. 
+* If getting new data from IndexedDB could overflow browser memory, we drop columns from our DataPoint instantiation before querying IndexedDB.
+
+## Status
+Under Review.
+
+## Consequences
+* Positive Outcomes:
+  * Ability to analyze a large number of data points without a server or database backing
+
+* Negative Outcomes and Mitigations:
+  * Risk: If IndexedDB doesn't allow for partial queries, we have to load everything into browser memory anyway
+    * Mitigation 1: re-think data storage to vectorize the storage of the data
+    * Mitigation 2: Move to a 3-tier architecture that can reduce browser memory load
+
+* Future Considerations:
+  * How realistic is the scalability of IndexedDB
+  * If a future goal is to allow for concurrent analysis of a dataset, the architecture would have to migrate to server-size storage.
