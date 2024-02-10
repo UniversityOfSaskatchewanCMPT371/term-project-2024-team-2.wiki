@@ -51,12 +51,12 @@ Good Example:<br/>
  
 Bad Example: 
 <br/>
-``const UserComponent = (props: any) => …``
+``const userComponent = (props: any) => …``
 <br/>
 
 Good Example: 
 <br/>
-``const UserComponent = (props: ``
+``const userComponent = (props: ``
 <br/>
 ``   { name: string, age: integer }``
 <br/>
@@ -66,7 +66,7 @@ Good Example:
 
 Example:
 <br/> 
-``const UserComponent = (props: ``
+``const userComponent = (props: ``
 <br/>
 ``   { name: string, age?: integer }``
 <br/> 
@@ -75,12 +75,13 @@ Example:
 ### 3. Use arrow function syntax for functional components
 
 ### 4. Use attributes directly from prop object to avoid prefixing
+- can access atrb1, atrb2, … directly instead of props.atrb1, props.atrb1, …
 
 Example:
 <br/> 
 ``const <componentName>: React.FC<componentProps> (props: <componetProps>) => {``
 <br/> 
-``const { atrb1, atrb2, … } = props``
+``   const { atrb1, atrb2, … } = props``
 <br/> 
 ``…``
 <br/> 
