@@ -47,9 +47,9 @@ Good Example:<br/>
 
 # Prop Usage
 ### 1. Practice passing in the component types with the props
+- use specific types instead of 'any'
  
 Bad Example: 
-- use specific types instead of 'any'
 <br/>
 ``const UserComponent = (props: any) => …``
 <br/>
