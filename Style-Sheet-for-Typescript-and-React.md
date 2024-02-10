@@ -75,7 +75,6 @@ Example:
 ### 3. Use arrow function syntax for functional components
 
 ### 4. Use attributes directly from prop object to avoid prefixing
-- can access atrb1, atrb2, … directly instead of props.atrb1, props.atrb1, …
 
 Example:
 <br/> 
@@ -87,6 +86,8 @@ Example:
 <br/> 
 ``}``
 <br/> 
+
+- can access atrb1, atrb2, … directly instead of props.atrb1, props.atrb1, …
 
 ### 5. Use keyword ``export`` for components
 
