@@ -68,4 +68,12 @@ Under Review.
 * Future Considerations:
   * How realistic is the scalability of IndexedDB
   * If a future goal is to allow for concurrent analysis of a dataset, the architecture would have to migrate to server-size storage.
+
 # 4. Component Diagram
+![Components Diagram drawio](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/94843824/96ccc0f6-1b23-48fc-bc48-b9591b86d453)
+
+## Context:
+This component diagram shows a high level of interaction and dependence of major components in this system.
+
+## Status:
+Under review 
