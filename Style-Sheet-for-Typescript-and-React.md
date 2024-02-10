@@ -13,8 +13,7 @@ Example:<br/>
 - function scoped in JavaScript, complex<br/> 
 - may lead to difficulty in understanding bugs 
 
-### 4. Ensure one variable per declaration
-<br/> 
+### 4. Ensure one variable per declaration<br/> 
 Bad Example:
 <br/> 
 ``let a = 1, b = 2;``
