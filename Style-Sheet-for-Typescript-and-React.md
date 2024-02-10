@@ -19,7 +19,7 @@ Bad Example:
 <br/> 
 ``let a = 1, b = 2;``
 <br/>
-<br/>
+
 Good Example:
 <br/> 
 ``let a = 1; let b = 2;``
