@@ -24,7 +24,7 @@ Good Example:<br/>
 ## Commenting
 
 - Try to avoid unnecessary comments and name variables/methods what they are
-- Use comments to provide context when unable to express through code (e.g. config files)
+- Use comments to provide context when unable to express through code (e.g. config files, hooks, event handling)
 - Explain why in comments, NOT how and what
 
 ### Single-line Comments: 
@@ -49,6 +49,7 @@ Good Example:<br/>
 ### 1. Practice passing in the component types with the props
  
 Bad Example: 
+- use specific types instead of 'any'
 <br/>
 ``const UserComponent = (props: any) => …``
 <br/>
