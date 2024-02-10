@@ -50,7 +50,6 @@ Good Example:<br/>
  
 Bad Example: 
 - use specific types instead of 'any'
-
 <br/>
 ``const UserComponent = (props: any) => …``
 <br/>
