@@ -50,8 +50,11 @@ Good Example:<br/>
  
 Bad Example: 
 - use specific types instead of 'any'
+
+<br/>
 ``const UserComponent = (props: any) => …``
 <br/>
+
 Good Example: 
 <br/>
 ``const UserComponent = (props: ``
@@ -70,5 +73,5 @@ Example:
 <br/> 
 ``) => …``
 
-## Reference
+# Reference
 https://google.github.io/styleguide/tsguide.html
