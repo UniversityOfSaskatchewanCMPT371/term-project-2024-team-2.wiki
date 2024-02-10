@@ -72,5 +72,11 @@ Example:
 <br/> 
 ``) => …``
 
+### 3. Use arrow function syntax for functional components
+
+### 4. Use attributes directly from prop object to avoid prefixing (props.<attributeName>)
+
+### 5. Use keyword ``export`` for components
+
 # Reference
 https://google.github.io/styleguide/tsguide.html
