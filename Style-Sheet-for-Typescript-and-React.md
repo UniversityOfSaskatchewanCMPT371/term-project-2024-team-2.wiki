@@ -74,7 +74,18 @@ Example:
 
 ### 3. Use arrow function syntax for functional components
 
-### 4. Use attributes directly from prop object to avoid prefixing (props.<attributeName>)
+### 4. Use attributes directly from prop object to avoid prefixing
+
+Example:
+<br/> 
+``const <componentName>: React.FC<componentProps> (props: <componetProps>) => {``
+<br/> 
+``const { atrb1, atrb2, … } = props``
+<br/> 
+``…``
+<br/> 
+``}``
+<br/> 
 
 ### 5. Use keyword ``export`` for components
 
