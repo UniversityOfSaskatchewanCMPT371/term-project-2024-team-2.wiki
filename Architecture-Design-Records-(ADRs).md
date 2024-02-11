@@ -75,5 +75,8 @@ Under Review.
 ## Context:
 This component diagram shows a high level of interaction and dependence of major components in this system.
 
+## Tobe Adress:
+- Will the data be processed dynamically or preprocessed?
+- Where to store the processed data as cache? 
 ## Status:
 Under review 
