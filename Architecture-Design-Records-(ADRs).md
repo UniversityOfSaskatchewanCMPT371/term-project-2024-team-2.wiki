@@ -70,7 +70,7 @@ Under Review.
   * If a future goal is to allow for concurrent analysis of a dataset, the architecture would have to migrate to server-size storage.
 
 # 4. Component Diagram
-![Components Diagram drawio](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/94843824/96ccc0f6-1b23-48fc-bc48-b9591b86d453)
+![Components Diagram](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/94843824/31d4ace7-3ff3-4bd3-a2c8-ed5a25a7b8bc)
 
 ## Context:
 This component diagram shows a high level of interaction and dependence of major components in this system.
