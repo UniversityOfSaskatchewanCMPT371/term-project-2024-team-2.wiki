@@ -54,7 +54,7 @@ This sequence diagram serves to guide our implementation of the interfaces betwe
 * If getting new data from IndexedDB could overflow browser memory, we drop columns from our DataPoint instantiation before querying IndexedDB.
 
 ## Status
-Under Review.
+Approved
 
 ## Consequences
 * Positive Outcomes:
