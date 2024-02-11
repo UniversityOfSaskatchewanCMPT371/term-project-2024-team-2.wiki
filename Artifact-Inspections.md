@@ -143,9 +143,23 @@ Artifact to be inspected:
 
 ## Meeting Minutes:
 ### Reading:
+Started to review Conducting Effective Code Review
+- It tells us what is a PR
+- How to make a pull request 
+- Important aspects of a pull request
+- How to link the pull request
+- How to close the pull Request
+- How our team plans to format our pull request
+- What the QA team vs Dev team does in each scenario for testing
+
+Reviwing a pull request
+- Established what needs to be done by the reviewer
+- Tells us hat this should be a conversation not just an auto approval
+- Jesse and Quin like how it looks and think it was well written
+
 
 ### Feedback:
-
+No feedback, feature was very well written.
 ## Followup:
 ### Addressed Feedback:
 
@@ -158,7 +172,7 @@ Template
 # Artifact Inspection: <name>
 - GitHub Inspection Issue: [#<issue>](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/<issue>)
 - GitHub Work Issue: [#<issue>](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/<issue>)
-- Date of Inspection:
+- Date of Inspection: Sunday February 11
 - Incremental Deliverable: 
 
 ## Participants:
