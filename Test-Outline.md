@@ -12,9 +12,6 @@ We will write the gherkins as early as we can, large parts of their functionalit
 
 All unit tests will be written by the developer creating the feature and must be completed before the QA team is to take over and very the other parts of the functionality.
 
-# Smoke Test
-
-When the test team is performing a smoke test after the the feature is complete, they will talk to the developer who implemented the feature to fix any bugs that are found. Once all unit tests are passed, and issues have been resolved the feature will be complete its smoke test.
 
 # Post Code Freeze
 
