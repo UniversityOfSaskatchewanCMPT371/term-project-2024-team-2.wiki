@@ -157,6 +157,11 @@ Reviwing a pull request
 - Tells us hat this should be a conversation not just an auto approval
 - Jesse and Quin like how it looks and think it was well written
 
+PR template
+- To establish a standard way of writing PR
+- Had to wait for ID2 to verify it was working due to not being in master
+- Was officially used in ID2 and was well received
+- Well written and clear
 
 ### Feedback:
 No feedback, feature was very well written.
@@ -172,11 +177,11 @@ Template
 # Artifact Inspection: <name>
 - GitHub Inspection Issue: [#<issue>](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/<issue>)
 - GitHub Work Issue: [#<issue>](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/<issue>)
-- Date of Inspection: Sunday February 11
+- Date of Inspection:
 - Incremental Deliverable: 
 
 ## Participants:
-- Author: 
+- Author:
 - Reader: 
 - Moderator/Recorder: 
 - Inspector: 
