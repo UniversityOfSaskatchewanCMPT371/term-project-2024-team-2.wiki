@@ -56,6 +56,7 @@ Do tests have to/should be in the React app?
 - Added docstrings in log-config.tsx explain how the loggers work with examples.
 - Removed existing test and added two test files to check log messages per the above feedback suggestion.
 - (Further changes after above) Update log config, its doc string and tests.
+
 ---
 # Artifact Inspection: Mitchell Wagner
 - GitHub Inspection Issue: [#92](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/92)
@@ -169,10 +170,51 @@ No feedback, feature was very well written.
 ### Addressed Feedback:
 
 ### Changes Made:
+
+---
+# Artifact Inspection: Zander
+- GitHub Inspection Issue: [#88](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/88)
+- GitHub Work Issue: [#64](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/64)
+- Date of Inspection: TBD
+- Incremental Deliverable: 3
+
+## Participants:
+- Author: Zander
+- Reader: Aesha
+- Moderator/Recorder: Jesse
+- Inspector: Mitchell
+
+## Review Package:
+Artifact to be inspected: [Create ESLint CI/CD](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/146)
+
+### Work Overview:
+- See PR comment [here](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/146)
+
+### Challenges Addressed/Encountered:
+- Finding an ESLint implementation to match our style guide. It was preferred to find an existing set of rules to closely match our style guide instead of reinventing the wheel. 
+  - [Airbnb's React/JSX Style Guide](https://airbnb.io/javascript/react/) works well to enforce React standards.
+  - [typescript-eslint](https://typescript-eslint.io) allows ESLint to work with TypeScript and includes many rules for TypeScript.
+  - [ESLint Recommended Rules](https://eslint.org/docs/latest/rules/) includes more good practices.
+  - [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) includes more React-based rules.
+- Making linting accessible and not a hinderance to everyone. I tried to make our linting setup strict to prevent issues like the ID2 release, but easy enough to work with.
+  - `npm run lint` command: This command should be used by all team members before pushing commits. It includes the `--fix` directive so ESLint will try to fix what it reasonably can. Other problems are descriptively reported in the console and need to be resolved manually.
+  - CI/CD integration: 
+      - Our CI/CD pipeline will run linting on PRs (like the build actions) with the same rules as when locally—except without the `--fix` directive. If there are any problems, the action will fail and prevent a merge. We can minimize these fails by running `npm run lint` before pushing commits and this action is meant as a last-resort catcher for problems that don't get caught prior.
+      - As part of the linting CI/CD action, [reviewdog](https://github.com/reviewdog/reviewdog) has been implemented to leave PR reviews and make comments where listing errors occur. This is meant to be clear and show exactly where ESLint finds problems so you don't have to go searching.
+
+## Meeting Minutes:
+### Reading:
+
+### Feedback:
+
+## Followup:
+### Addressed Feedback:
+
+### Changes Made:
 ---
 
 ---
-Template
+#Template
 
 # Artifact Inspection: <name>
 - GitHub Inspection Issue: [#<issue>](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/<issue>)
@@ -203,5 +245,3 @@ Artifact to be inspected: [<artifact_name>](<artifact_link>)
 
 ### Changes Made:
 ---
-
-
