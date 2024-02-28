@@ -204,13 +204,22 @@ Artifact to be inspected: [Create ESLint CI/CD](https://github.com/UniversityOfS
 
 ## Meeting Minutes:
 ### Reading:
+- This is covering the ES Linting, using the Airbnb's React TS Style guide. 
+- Locally if you run it, it will fix issues, but remotely it does not change. 
+- Most changes with this PR is fixing files already in the Project. 
+- Does not check node modules
+- lots of formatting changes automated by the ES linter 
+- it ignores config files
+- Linter only runs on src files, does not run on the gherkins 
+- we are going to need to have error supression when creating vectors inside objects for efficiency
+- CI/CD runs ES Lint on any remote pushes, automatically making comments where there issues are if there are any 
+- Enforces naming conventions so no more duplicate folder issues
+
 
 ### Feedback:
-
-## Followup:
-### Addressed Feedback:
-
+- disable the prop spreading project wide
 ### Changes Made:
+- None, just have to disable the prop spreading rule because of the frequency we will be doing it
 ---
 
 # Artifact Inspection: Jesse Haug
