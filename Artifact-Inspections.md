@@ -213,6 +213,42 @@ Artifact to be inspected: [Create ESLint CI/CD](https://github.com/UniversityOfS
 ### Changes Made:
 ---
 
+# Artifact Inspection: Jesse Haug
+- GitHub Inspection Issue: [#90](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/<90>)
+- GitHub Work Issue: [#13](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/13)
+- Date of Inspection: To be determined
+- Incremental Deliverable: 3
+
+## Participants:
+- Author: Jesse 
+- Reader: Mitchell
+- Moderator/Recorder: Joe
+- Inspector: Trang
+
+## Review Package:
+Artifact to be inspected: [<artifact_name>](<artifact_link>)
+
+### Work Overview:
+For this ticket I was charged with the task of mapping 3D-data points to a graph and have their position always be 
+accurately mapped out to the graph based on input. A side task was to remove the legacy code of my previous spike prototype. 
+
+### Challenges Addressed/Encountered:
+There were issues with the positioning of the Axis being off from its supposed starting position in the codebase. Turns out this 
+was due to the fact that the Axis were wrapped in a group that had its position set, but the axis were also having their positions set 
+as well. This was causing some sort of bug with the location being slightly off, making data points not appear in the right area based on 
+the given data. 
+
+## Meeting Minutes:
+### Reading:
+
+### Feedback:
+
+## Followup:
+### Addressed Feedback:
+
+### Changes Made:
+---
+
 ---
 #Template
 
