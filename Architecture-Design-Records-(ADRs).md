@@ -80,3 +80,32 @@ This component diagram shows a high level of interaction and dependence of major
 - Where to store the processed data as cache? 
 ## Status:
 Under review 
+
+
+# 5. Data Access Layer (DAL) Abstraction Design
+
+![DAL_abstraction_design](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/60230689/f873fed9-8943-4615-b8a0-4932e8ec985e)
+
+## Context
+The abstract the backed data access from the application, and ensure consistency of data interactions we require a design specification for how our data layer will be interacted with, and how it will interact with IndexedDB.
+
+## Decision
+* For right now, we are not going to worry about multiple data sources, as we are uncertain how performant IndexedDB is. So we will only build out IndexedDB interactions, and expand upon it if we need more performance.
+* Dextie is a library found by Trang that simplifies interactions with IndexedDB and will be the interface that we interact with.
+* DAL interface will provide interfaces for saving data, listing available columns to plot, retrieving plottable data, and retrieving PCA columns.
+* The DAL may call processing pipelines and PCA functionalities defined elsewhere, depending on the call
+* Store data column-wise for retrival
+* Store standardized data to expedite PCA calculations (partial solution caching)
+
+## Status
+Under Review
+
+## Consequences
+* Positive Outcomes:
+  * Layer abstraction simplifies data access 
+  * Internally, can be easily extended for more complex caching operations
+  * Storing data column-wise allows us to retrieve the minimum amount of data necessary for the operation
+
+* Negative Outcomes and Mitigations:
+  * Risk: IndexedDB is still too slow
+    * Mitigation 1: Implement some more complex caching procedures behind the DAL interface
