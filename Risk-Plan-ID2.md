@@ -3,7 +3,7 @@
 ### 1. CSPIP Interviews
 * Severity - 4
 * Likelihood - 5
-* Mitigate: know everyones schedule, plan around midterms
+* Mitigate: know everyones schedule
 * Contingency Plan: have someone ready to take over or help complete task
 ### 2. Code Changes Close to Deadline
 * Severity - 4
