@@ -119,11 +119,13 @@ Under Review
 
 # 6. Flow Diagram
 
- 
+![ID3-371FlowDiagram](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/118713898/4ecdc012-51e0-4a93-909d-1ae6fe27c7c0)
+
 ## Context
 This is a Flow diagram throwing the process in which a user enters the program to the point where they exit the program. It does not cover all uses case
 or possibilities, just one.
 
+![ID3-371FlowDiagram](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/118713898/4ecdc012-51e0-4a93-909d-1ae6fe27c7c0)
 
 
 ## Process Plan (this case) 
