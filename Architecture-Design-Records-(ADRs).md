@@ -105,7 +105,7 @@ $$sd=\sqrt{\frac{S2}{n}-\left(\frac{S1}{n}\right)^2}$$
 * Once a PCA analysis has been determined to be useful and appropriate, those columns can be saved by calling the same data storage routines as when loading in the dataset
 
 ## Status
-Under Review
+Accepted
 
 ## Consequences
 * Positive Outcomes:
