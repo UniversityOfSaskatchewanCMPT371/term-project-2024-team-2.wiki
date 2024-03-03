@@ -116,3 +116,4 @@ Under Review
 * Negative Outcomes and Mitigations:
   * Risk: IndexedDB is still too slow
     * Mitigation 1: Implement some more complex caching procedures behind the DAL interface
+
