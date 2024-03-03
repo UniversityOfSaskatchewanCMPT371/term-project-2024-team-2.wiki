@@ -248,14 +248,44 @@ as well. This was causing some sort of bug with the location being slightly off,
 the given data. 
 
 ## Meeting Minutes:
-### Reading:
+### Reading: 
+Read through the artifacts description
+
+- In dataPoints.tsx, he explained how he was asserting to make sure that the proper amount of data is given
+- Proper position of axis starting points etc,… the % of the data passed in compared to max value of the pcas, etc…
+
+- He went through the equation used in  dataPoints.tsx:
+(((data[0] / max) * (scale * length)) / 2) + offset of AxisStartPoints position ( because if the axis are not at (0,0) because if they were the users would see it way below. So he moved the axis to the user for now as a working solution)
+
+- Explained that he started by test each data point individually to make sure they all work as intended
+
+- He removed the group fragments around the axis because it was offsetting the set position of the axis 
+
 
 ### Feedback:
 
+- We could add one function to test all  data points positions instead of test one datapoint at a time.”
+
+- We can also use a position generator (more on that if necessary)
+
+
 ## Followup:
+
+- Assert.equals not being a function is still causing an issue
+
+- We are still not able to use position labels because of the issue with Drei(havent figured how to fix that). He can’t comment it out because it would cause the whole graph to black out sohe  used some typescript of suppression to avoid that.
+
+- Change the axis starting position (if it is figured out) instead of the position of the user 
+
+- Make a function that we can call back to test a datapoint’s position
+
 ### Addressed Feedback:
 
+
+
 ### Changes Made:
+
+
 ---
 
 ---
