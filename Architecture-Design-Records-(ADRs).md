@@ -84,7 +84,7 @@ Under review
 
 # 5. Data Access Layer (DAL) Abstraction Design
 
-![DAL_abstraction_design](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/60230689/f873fed9-8943-4615-b8a0-4932e8ec985e)
+![data_flow_sequence_diagram](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/60230689/5939d557-8582-4dd8-a005-f2500049d9e7)
 
 ## Context
 The abstract the backed data access from the application, and ensure consistency of data interactions we require a design specification for how our data layer will be interacted with, and how it will interact with IndexedDB.
@@ -94,8 +94,15 @@ The abstract the backed data access from the application, and ensure consistency
 * Dextie is a library found by Trang that simplifies interactions with IndexedDB and will be the interface that we interact with.
 * DAL interface will provide interfaces for saving data, listing available columns to plot, retrieving plottable data, and retrieving PCA columns.
 * The DAL may call processing pipelines and PCA functionalities defined elsewhere, depending on the call
-* Store data column-wise for retrival
-* Store standardized data to expedite PCA calculations (partial solution caching)
+* Store data column-wise for retrieval
+* Store standardized data (0 centered with a standard deviation, $sd$, of 1) to expedite PCA calculations (partial solution caching). Data standardization is the last stage at which the columns subject to PCA are independent of one-another. Therefore, by storing the standardized version of the dataset, we can expedite the calculation of PCA matrices.
+* We track the following in a look-up table to aid in reducing the time and retrievals required to standardize the input data.
+$$n=\sum_{i=1}^{n}1$$
+$$S1=\sum_{i=1}^{n}x_i$$
+$$S2=\sum_{i=1}^{n}x_i^2$$
+$$avg=\frac{S1}{n}$$
+$$sd=\sqrt{\frac{S2}{n}-\left(\frac{S1}{n}\right)^2}$$
+* Once a PCA analysis has been determined to be useful and appropriate, those columns can be saved by calling the same data storage routines as when loading in the dataset
 
 ## Status
 Under Review
