@@ -235,7 +235,7 @@ Artifact to be inspected: [Create ESLint CI/CD](https://github.com/UniversityOfS
 - Inspector: Trang
 
 ## Review Package:
-Artifact to be inspected: [<artifact_name>](<artifact_link>)
+Artifact to be inspected: [Data Points in 3D Space](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/156)
 
 ### Work Overview:
 For this ticket I was charged with the task of mapping 3D-data points to a graph and have their position always be 
