@@ -117,3 +117,21 @@ Under Review
   * Risk: IndexedDB is still too slow
     * Mitigation 1: Implement some more complex caching procedures behind the DAL interface
 
+# 6. Flow Diagram
+
+ 
+## Context
+This is a Flow diagram throwing the process in which a user enters the program to the point where they exit the program. It does not cover all uses case
+or possibilities, just one.
+
+
+
+## Process Plan (this case) 
+
+* Right now we have it planned that the first thing the user does is enter in the CSV file that they wish to view via URL or Local. 
+* User then chooses what fields will be used for the PCA. 
+* After user decides the graph will start calculating PCA and the axis will render on screen/ 
+* Data points then show up, allowing for selection to see data. 
+This may change as development goes on and we see possible limitations and wait times from IndexedDB. 
+
+
