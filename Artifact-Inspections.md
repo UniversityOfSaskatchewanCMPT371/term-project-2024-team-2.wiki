@@ -273,7 +273,7 @@ Read through the artifacts description
 
 - Assert.equals not being a function is still causing an issue
 
-- We are still not able to use position labels because of the issue with Drei (we haven't figured how to fix that). He can’t comment it out because it would cause the whole graph to black out sohe  used some typescript of suppression to avoid that.
+- We are still not able to use position labels because of the issue with Drei (we haven't figured how to fix that). He can’t comment it out because it would cause the whole graph to black out sohe  used some typescript suppression to avoid that.
 
 - Change the axis starting position (if it is figured out) instead of the position of the user 
 
