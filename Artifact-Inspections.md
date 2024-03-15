@@ -306,7 +306,7 @@ Artifact to be inspected: [3D UI Mockup](https://app.vectary.com/p/3NwHzem8nFk1l
 I wireframed our web application on Figma and then converted it to 3D space using the Vectary platform. Each frame in Figma represents a control panel in Vectary that the user can interact with by moving around the space.
 
 ### Challenges Addressed/Encountered:
-* Learning a new 3D modelling tool for the first time
+* Learning a new 3D modelling tool for the first time (a lot of trial and error!)
 * Vectary is beginner-friendly but many advanced modelling and collaboration tools it offers requires subscription 
 * Difficult to display text on labels and the axis in Vectary
 
