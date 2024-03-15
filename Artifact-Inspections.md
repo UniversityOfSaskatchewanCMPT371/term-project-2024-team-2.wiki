@@ -287,7 +287,36 @@ Read through the artifacts description
 
 
 ---
+# Artifact Inspection: Aesha Patel
+- GitHub Inspection Issue: [#<89>](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/<89>)
+- GitHub Work Issue: [#139](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/139)
+- Date of Inspection: March 16th, 2023
+- Incremental Deliverable: ID3
 
+## Participants:
+- Author: Aesha
+- Reader: 
+- Moderator/Recorder: 
+- Inspector: Tony
+
+## Review Package:
+Artifact to be inspected: [<artifact_name>](<artifact_link>)
+
+### Work Overview:
+
+### Challenges Addressed/Encountered:
+
+## Meeting Minutes:
+### Reading:
+
+### Feedback:
+
+## Followup:
+### Addressed Feedback:
+
+### Changes Made:
+
+---
 ---
 #Template
 
