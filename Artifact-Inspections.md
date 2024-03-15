@@ -303,7 +303,7 @@ Read through the artifacts description
 Artifact to be inspected: [3D UI Mockup](https://app.vectary.com/p/3NwHzem8nFk1l4xDXZV1su), [Figma Prototype](https://www.figma.com/file/iIwlISnFTGghFbtVxN14J5/UI-Prototype?type=design&node-id=0%3A1&mode=design&t=fZbRkhsvzJk9cUbO-1)
 
 ### Work Overview:
-I wireframed our web application on Figma and then converted it to 3D space using the Vectary platform. Each frame in Figma represents a panel that the user can interact with by moving around the space.
+I wireframed our web application on Figma and then converted it to 3D space using the Vectary platform. Each frame in Figma represents a panel in Vectary that the user can interact with by moving around the space.
 
 ### Challenges Addressed/Encountered:
 * Learning a new 3D modelling tool for the first time
