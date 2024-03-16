@@ -24,7 +24,7 @@
 * Severity - 4
 * Likelihood - 3
 * Mitigate: ensure restrictions are put in place, test with non important info first to see if logging info is lost
-* Contingency Plan:
+* Contingency Plan: send logger info to a back up file/server
 ### 6. IndexedDB Data Getting Jumbled
 * Severity - 5
 * Likelihood - 2
