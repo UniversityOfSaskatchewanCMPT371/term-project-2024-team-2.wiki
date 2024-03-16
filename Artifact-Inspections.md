@@ -295,9 +295,9 @@ Read through the artifacts description
 
 ## Participants:
 - Author: Aesha
-- Reader: 
-- Moderator/Recorder: 
-- Inspector: Tony
+- Reader: Zander
+- Moderator/Recorder: Matthew
+- Inspector: Quinn
 
 ## Review Package:
 Artifact to be inspected: [3D UI Mockup](https://app.vectary.com/p/3NwHzem8nFk1l4xDXZV1su), [Figma Prototype](https://www.figma.com/file/iIwlISnFTGghFbtVxN14J5/UI-Prototype?type=design&node-id=0%3A1&mode=design&t=fZbRkhsvzJk9cUbO-1)
@@ -312,8 +312,28 @@ I wireframed our web application on Figma and then converted it to 3D space usin
 
 ## Meeting Minutes:
 ### Reading:
+- Low-level and high-level (3D) mockups
+- Drop-down menus with multi-select for fields
+- Scree plot, number of PCA k's, and other PCA-specific information on the same panel
+- Axis control modal
+ - What is orientation in this sense? All axis are independent of each other for scale and orientation.
+ - Similar tabbing as the data selection
+- Modal selection to change colour and label of data points
+ - What do we actually do with the label? Hove and show? Always show? Show in selection details?
+- Good mockup, especially the Vectory 3D mockup
+- What are colour and marker fields for?
+ - In the spec, those are for a fourth dimension
+- Might need to look into a SPIKE to get a modal working in VR. (Next iteration)
 
 ### Feedback:
+- Can we add "Clear Dataset" and "Clear URL Field" buttons since those interactions are cumbersome in VR?
+- Scree plot in the mockup have a chart
+- Change the axis to be x, y, and z axis, marker, and colour
+ - All have a tab
+ - All have field select
+ - Axes have scale and rotation sliders
+ - Colour has colour selection options
+ - Marker has shape and size scaling options
 
 ## Followup:
 ### Addressed Feedback:
