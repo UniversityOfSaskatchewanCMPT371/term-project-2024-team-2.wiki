@@ -337,9 +337,13 @@ I wireframed our web application on Figma and then converted it to 3D space usin
 
 ## Followup:
 ### Addressed Feedback:
+- All feedback addressed, refer to changes below.
 
 ### Changes Made:
-
+- Added two new buttons to initial panel for clearing URL field and loaded dataset
+- Updated PCA panel to display scree plot chart
+- Took out 'Space Settings' panel, and instead added scale and orientation sliders under each axis settings
+- Added 2 new headers, 'Marker' and 'Colour', under 'Axis Controls' panel with appropriate colour and shape setting options for continuous/categorical datasets
 ---
 ---
 #Template
