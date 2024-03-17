@@ -84,7 +84,7 @@ Under review
 
 # 5. Data Access Layer (DAL) Abstraction Design
 
-![data_flow_sequence_diagram](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/60230689/5939d557-8582-4dd8-a005-f2500049d9e7)
+![data_flow_sequence_diagram](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/60230689/b8b28f92-12dc-40ec-ac2f-9d6f255afdbd)
 
 ## Context
 The abstract the backed data access from the application, and ensure consistency of data interactions we require a design specification for how our data layer will be interacted with, and how it will interact with IndexedDB.
@@ -102,7 +102,7 @@ $$S1=\sum_{i=1}^{n}x_i$$
 $$S2=\sum_{i=1}^{n}x_i^2$$
 $$avg=\frac{S1}{n}$$
 $$sd=\sqrt{\frac{S2}{n}-\left(\frac{S1}{n}\right)^2}$$
-* Once a PCA analysis has been determined to be useful and appropriate, those columns can be saved by calling the same data storage routines as when loading in the dataset
+* Once a PCA analysis has been determined to be useful and appropriate, those columns can be saved by adding them to a PCA-specific data column
 
 ## Status
 Accepted
