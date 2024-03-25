@@ -346,20 +346,22 @@ I wireframed our web application on Figma and then converted it to 3D space usin
 - Added 2 new headers, 'Marker' and 'Colour', under 'Axis Controls' panel with appropriate colour and shape options for continuous/categorical datasets
 ---
 
-Artifact Inspection: Trang
-GitHub Inspection Issue: [#](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/216)
-GitHub Work Issue: [#](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/117)
-Date of Inspection: Mar 24, 2024
-Incremental Deliverable: 5
-Participants: 
-Author:
-Reader: Tony
-Moderator/Recorder: Jesse
-Inspector: Matthew
-Review Package:
+#Artifact Inspection: Trang Nguyen
+- GitHub Inspection Issue: [#](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/216)
+- GitHub Work Issue: [#](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/117)
+- Date of Inspection: Mar 24, 2024
+- Incremental Deliverable: 5
+
+#Participants: 
+- Author: Trang
+- Reader: Tony
+- Moderator/Recorder: Jesse
+- Inspector: Matthew
+
+#Review Package:
 Artifact to be inspected: [<artifact_name>](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/216)
 
-Work Overview:
+#Work Overview:
 Challenges Addressed/Encountered:
 Meeting Minutes:
 Reading:
