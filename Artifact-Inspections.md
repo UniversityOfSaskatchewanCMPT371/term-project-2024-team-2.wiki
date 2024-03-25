@@ -359,16 +359,16 @@ I wireframed our web application on Figma and then converted it to 3D space usin
 - Inspector: Matthew
 
 #Review Package:
-Artifact to be inspected: [<artifact_name>](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/216)
+- Artifact to be inspected: [<artifact_name>](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/216)
 
 #Work Overview:
-Challenges Addressed/Encountered:
-Meeting Minutes:
-Reading:
-Feedback:
-Followup:
-Addressed Feedback:
-Changes Made:
+- Challenges Addressed/Encountered:
+- Meeting Minutes:
+- Reading:
+- Feedback:
+- Followup:
+- Addressed Feedback:
+- Changes Made:
 ---
 #Template
 
