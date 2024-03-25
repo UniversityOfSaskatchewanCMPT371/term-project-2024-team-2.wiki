@@ -392,12 +392,27 @@ Artifact to be inspected: [<artifact_name>](<artifact_link>)
 ### Challenges Addressed/Encountered:
 
 ## Meeting Minutes:
-### Reading:
+* Tony read through the summary that Trang wrote for the inspection for ticket 117
+* Issue was fixed by downloading the font to the repository/ specifying a URL on where to find the font 
 
+### Reading:
+* Font was downloaded/got from a url specified in file sans-serif.normal.100.woff
+* Looking at the tests, where MockServer would listen, reset handlers, and close
+* Axis Tests were changed to handle these changes. 
+* MockServer.tsx is using setupServer to act like a server 
+* 'fs' was set up inside MockerServer.tsx in order to read the font file that we have created inside node
+* Creation of setup environment variable in order to get rid of a error/warnings about not being configured to the react/app environment
+ 
 ### Feedback:
+* possible issue with the group tags surrounding the axis throwing off the positioning
+* Maybe delete the commented out code for mockup
 
 ## Followup:
+* Everything else looks good, fixes the issue quite well
+
 ### Addressed Feedback:
+* group does not effect these axis positions. 
 
 ### Changes Made:
+* Deleted commented code
 ---
