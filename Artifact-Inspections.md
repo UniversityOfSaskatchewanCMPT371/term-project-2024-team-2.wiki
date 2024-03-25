@@ -346,29 +346,49 @@ I wireframed our web application on Figma and then converted it to 3D space usin
 - Added 2 new headers, 'Marker' and 'Colour', under 'Axis Controls' panel with appropriate colour and shape options for continuous/categorical datasets
 ---
 
-#Artifact Inspection: Trang Nguyen
-- GitHub Inspection Issue: [#](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/216)
-- GitHub Work Issue: [#](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/117)
+# Artifact Inspection: Trang Nguyen
+- GitHub Inspection Issue: [PR #216](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/216)
+- GitHub Work Issue: [Issue #117](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/117)
 - Date of Inspection: Mar 24, 2024
 - Incremental Deliverable: 5
 
-#Participants: 
+## Participants: 
 - Author: Trang
 - Reader: Tony
 - Moderator/Recorder: Jesse
 - Inspector: Matthew
 
-#Review Package:
-- Artifact to be inspected: [<artifact_name>](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/216)
+## Review Package:
+- Artifact to be inspected: [PR #216](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/216)
 
-#Work Overview:
-- Challenges Addressed/Encountered:
-- Meeting Minutes:
-- Reading:
-- Feedback:
-- Followup:
-- Addressed Feedback:
-- Changes Made:
+## Work Overview:
+### Challenges Addressed/Encountered:
+* Tests for components including a Text component are failing
+### Meeting Minutes:
+* Tony read through the summary that Trang wrote for the inspection for ticket 117
+* Issue was fixed by downloading the font to the repository/ specifying a URL on where to find the font 
+
+#### Reading:
+* Font was downloaded/got from a url specified in file sans-serif.normal.100.woff
+* Looking at the tests, where MockServer would listen, reset handlers, and close
+* Axis Tests were changed to handle these changes. 
+* MockServer.tsx is using setupServer to act like a server 
+* 'fs' was set up inside MockerServer.tsx to read the font file that we have created inside node
+* Creation of setup environment variable to get rid of an error/warnings about not being configured to the react/app environment
+ 
+#### Feedback:
+* possible issue with the group tags surrounding the axis throwing off the positioning
+* Maybe delete the commented-out code for the mockup
+
+### Followup:
+* Everything else looks good, fixes the issue quite well
+
+#### Addressed Feedback:
+* group does not affect these axis positions. 
+
+#### Changes Made:
+* Deleted commented code
+
 ---
 #Template
 
@@ -392,27 +412,16 @@ Artifact to be inspected: [<artifact_name>](<artifact_link>)
 ### Challenges Addressed/Encountered:
 
 ## Meeting Minutes:
-* Tony read through the summary that Trang wrote for the inspection for ticket 117
-* Issue was fixed by downloading the font to the repository/ specifying a URL on where to find the font 
 
 ### Reading:
-* Font was downloaded/got from a url specified in file sans-serif.normal.100.woff
-* Looking at the tests, where MockServer would listen, reset handlers, and close
-* Axis Tests were changed to handle these changes. 
-* MockServer.tsx is using setupServer to act like a server 
-* 'fs' was set up inside MockerServer.tsx in order to read the font file that we have created inside node
-* Creation of setup environment variable in order to get rid of a error/warnings about not being configured to the react/app environment
  
 ### Feedback:
-* possible issue with the group tags surrounding the axis throwing off the positioning
-* Maybe delete the commented out code for mockup
 
 ## Followup:
-* Everything else looks good, fixes the issue quite well
 
 ### Addressed Feedback:
-* group does not effect these axis positions. 
 
 ### Changes Made:
-* Deleted commented code
+
+
 ---
