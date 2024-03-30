@@ -405,7 +405,7 @@ I wireframed our web application on Figma and then converted it to 3D space usin
 - Inspector: 
 
 ## Review Package:
-Artifact to be inspected: [199 smoke test for display points gherkin #235](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/235)
+Artifact to be inspected: [Smoke Test for Display Points](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/235)
 
 ### Work Overview:
 
