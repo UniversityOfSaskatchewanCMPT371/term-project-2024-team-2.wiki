@@ -408,8 +408,10 @@ I wireframed our web application on Figma and then converted it to 3D space usin
 Artifact to be inspected: [Smoke Test for Display Points](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/235)
 
 ### Work Overview:
+Did not have smoke tests created. Needed a way to have “automatic smoke testing” with a human in the loop. Using the test hooks created by Mitch, I implemented a smoke test for displaying data points on a graph.
 
 ### Challenges Addressed/Encountered:
+After creating my first one and becoming familiar with how our smoke tests are going to work it, I was able to adjust code with test hooks and create a test file to run once the human has run the test loop. A problem I had was accessing the data that is with the point. I was able to access the position of the data and made a test case with that.
 
 ## Meeting Minutes:
 
