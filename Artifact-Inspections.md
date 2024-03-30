@@ -392,20 +392,20 @@ I wireframed our web application on Figma and then converted it to 3D space usin
 ---
 #Template
 
-# Artifact Inspection: <name>
-- GitHub Inspection Issue: [#<issue>](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/<issue>)
-- GitHub Work Issue: [#<issue>](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/<issue>)
+# Artifact Inspection: Quinn Brown
+- GitHub Inspection Issue: [#93](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/93)
+- GitHub Work Issue: [#199](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/199)
 - Date of Inspection:
-- Incremental Deliverable: 
+- Incremental Deliverable: 5
 
 ## Participants:
-- Author:
+- Author: Quinn
 - Reader: 
-- Moderator/Recorder: 
+- Moderator/Recorder: Mitch
 - Inspector: 
 
 ## Review Package:
-Artifact to be inspected: [<artifact_name>](<artifact_link>)
+Artifact to be inspected: [199 smoke test for display points gherkin #235](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/235)
 
 ### Work Overview:
 
