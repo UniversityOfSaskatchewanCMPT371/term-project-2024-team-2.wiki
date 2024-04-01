@@ -395,14 +395,14 @@ I wireframed our web application on Figma and then converted it to 3D space usin
 # Artifact Inspection: Quinn Brown
 - GitHub Inspection Issue: [#93](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/93)
 - GitHub Work Issue: [#199](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/199)
-- Date of Inspection:
+- Date of Inspection: April 1, 2024
 - Incremental Deliverable: 5
 
 ## Participants:
 - Author: Quinn
-- Reader: 
-- Moderator/Recorder: Mitch
-- Inspector: 
+- Reader: Jesse
+- Moderator/Recorder: Matthew
+- Inspector: Mitch
 
 ## Review Package:
 Artifact to be inspected: [Smoke Test for Display Points](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/pull/235)
