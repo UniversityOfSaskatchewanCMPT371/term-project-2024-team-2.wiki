@@ -389,9 +389,6 @@ I wireframed our web application on Figma and then converted it to 3D space usin
 #### Changes Made:
 * Deleted commented code
 
----
-#Template
-
 # Artifact Inspection: Quinn Brown
 - GitHub Inspection Issue: [#93](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/93)
 - GitHub Work Issue: [#199](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/issues/199)
@@ -416,14 +413,24 @@ After creating my first one and becoming familiar with how our smoke tests are g
 ## Meeting Minutes:
 
 ### Reading:
+- Created and added smoke tests using the custom test hooks
+- The hook goes to the browser's local storage, which can then be downloaded as a file
+- Writing test data
+- Expect logs to be truthy
+- Tests for 
+   - Datapoint select
+   - Hove with remote
+   - Datapoint is rendered
+   - Correct data is displayed when selecting points
  
 ### Feedback:
+- Works well and was run locally to confirm
+- Add testing for specific data point selection
 
 ## Followup:
 
 ### Addressed Feedback:
+- Added a test for selecting a specific data point
 
 ### Changes Made:
-
-
----
+- Added a test for selecting a specific data point
