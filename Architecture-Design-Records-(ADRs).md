@@ -123,7 +123,7 @@ Accepted
 This is a Flow diagram throwing the process in which a user enters the program to the point where they exit the program. It does not cover all uses case
 or possibilities, just one.
 
-![id5_user_flow_diagram](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/60230689/d56a4de9-57bb-4c62-b0ff-a53265f6ec04)
+![id5_user_flow_diagram](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/60230689/3dad22dc-4957-4086-a3af-a7788e976292)
 
 ## Process Plan (this case) 
 
@@ -131,6 +131,5 @@ or possibilities, just one.
 * User then chooses what fields will be used for the PCA. 
 * After user decides the graph will start calculating PCA and the axis will render on screen/ 
 * Data points then show up, allowing for selection to see data. 
-This may change as development goes on and we see possible limitations and wait times from IndexedDB. 
 
 
