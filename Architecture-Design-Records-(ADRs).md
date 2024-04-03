@@ -123,8 +123,7 @@ Accepted
 This is a Flow diagram throwing the process in which a user enters the program to the point where they exit the program. It does not cover all uses case
 or possibilities, just one.
 
-![ID3-371FlowDiagram](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/118713898/4ecdc012-51e0-4a93-909d-1ae6fe27c7c0)
-
+![id5_user_flow_diagram](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/assets/60230689/d56a4de9-57bb-4c62-b0ff-a53265f6ec04)
 
 ## Process Plan (this case) 
 
