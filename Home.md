@@ -17,3 +17,16 @@ If you are a developer looking to contribute to the project, please familiarize 
 
 ### How We Test
 - [Writing Gherkins](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/wiki/How-to-write-a-gherkin)
+
+### Demo Datasets
+- [Grand Activity Log - Demo Data.csv](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-2/files/14873381/Grand.Activity.Log.-.Demo.Data.csv)
+- https://web-test.subzeero.dev/5by5.csv
+- https://web-test.subzeero.dev/box.csv
+- https://web-test.subzeero.dev/box_dup_headers.csv
+- https://web-test.subzeero.dev/box_missing_last_col.csv
+- https://web-test.subzeero.dev/0.csv
+- https://web-test.subzeero.dev/2000.csv
+- https://web-test.subzeero.dev/10000.csv
+- https://web-test.subzeero.dev/50000.csv
+- https://web-test.subzeero.dev/500000.csv
+- https://web-test.subzeero.dev/GrandActivityLog-DemoData.csv
